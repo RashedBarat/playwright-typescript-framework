@@ -15,6 +15,10 @@ export class DashboardPage {
 
     }
 
+    async goto() {
+        await this.page.goto('/home');
+    }
+
     async signOut() {
 
         await this.signOutButton.click();

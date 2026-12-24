@@ -2,8 +2,7 @@ import { test, expect } from '../fixtures/pages';
 
 test('Dashboard Test', async ({ loginPage, dashboardPage }) => {
 
-    await loginPage.goto();
-    await loginPage.login('admin', 'Pass@9211');
+    await dashboardPage.goto();
 
     await expect(dashboardPage.welcomeMessage).toBeVisible();
 

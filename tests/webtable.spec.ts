@@ -2,9 +2,8 @@ import { test, expect } from '../fixtures/pages';
 import members from '../test-data/members.json';
 
 
-test.beforeEach(async ({ loginPage, webTablePage }) => {
-    await loginPage.goto();
-    await loginPage.login('admin', 'Pass@9211');
+test.beforeEach(async ({ dashboardPage, webTablePage }) => {
+    await dashboardPage.goto();
     await webTablePage.open();
 });
 

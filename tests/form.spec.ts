@@ -1,9 +1,8 @@
 import { test, expect } from '../fixtures/pages';
 import formData from '../test-data/formData.json';
 
-test.beforeEach(async ({ loginPage, formPage }) => {
-    await loginPage.goto();
-    await loginPage.login('admin', 'Pass@9211');
+test.beforeEach(async ({ dashboardPage, formPage }) => {
+    await dashboardPage.goto();
     await formPage.openFormPage();
 });
 
