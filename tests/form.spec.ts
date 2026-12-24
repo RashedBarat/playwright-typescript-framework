@@ -49,8 +49,8 @@ test('user can turn off email notifications', async ({ formPage }) => {
 });
 
 test('user can upload a resume', async ({ formPage, page }) => {
-    await formPage.uploadResume('test-data/resume.pdf');
-    await expect(formPage.resume).toHaveValue(/resume\.pdf/);
+    await formPage.uploadResume('test-data/Resume.pdf');
+    await expect(formPage.resume).toHaveValue(/Resume\.pdf/);
 
 });
 
@@ -64,7 +64,7 @@ test('user can write a bio', async ({ formPage }) => {
 
 
 test('submitted payload shows all the form data', async ({ formPage }) => {
-    
+
     await formPage.fillForm(formData.fullName, formData.email, formData.password, formData.phone, formData.website, formData.age);
     await formPage.choosePrimaryRole(formData.role);
     await formPage.genderOption(formData.gender).check();
