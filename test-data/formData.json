@@ -1,0 +1,12 @@
+{
+  "fullName": "John Doe",
+  "email": "john.doe@example.com",
+  "password": "Password123",
+  "phone": "1234567890",
+  "website": "https://www.johndoe.com",
+  "age": "30",
+  "role": "QA Engineer",
+  "gender": "male",
+  "interests": ["coding", "music"],
+  "bio": "I am a QA Engineer with a passion for coding and music."
+}

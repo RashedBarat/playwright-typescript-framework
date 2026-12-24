@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Priya Patel",
+        "status": "Inactive"
+    },
+    {
+        "name": "David Kim",
+        "status": "Active"
+    },
+    {
+        "name": "Alex Johnson",
+        "status": "Active"
+    },
+    {
+        "name": "Suyash Sharma",
+        "status": "Active"
+    },
+    {
+        "name": "Sarah Connor",
+        "status": "Pending"
+    }
+]
