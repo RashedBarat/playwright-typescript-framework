@@ -1,11 +1,11 @@
 import { test, expect } from '../fixtures/pages';
 
-test('Login Test', async ({ loginPage }) => {
+test('Login Test', async ({ loginPage, dashboardPage }) => {
 
   await loginPage.goto();
   await loginPage.login('admin', 'Pass@9211');
 
-  await expect(loginPage.signInButton).toBeVisible();
+  await expect(dashboardPage.signOutButton).toBeVisible();
 
 }
 )
