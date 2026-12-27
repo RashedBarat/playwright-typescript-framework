@@ -8,8 +8,7 @@ import { AlertsPage } from '../pages/AlertsPage';
 import { FramePage } from '../pages/FramePage';
 import { ShoppingPage } from '../pages/ShoppingPage';
 import { CalendarPage } from '../pages/CalendarPage';
-
-
+import { MouseActionsPage } from '../pages/MouseActionsPage';
 
 type MyFixtures = {
 
@@ -22,6 +21,7 @@ type MyFixtures = {
     framePage: FramePage;
     shoppingPage: ShoppingPage;
     calendarPage: CalendarPage;
+    mouseActionsPage: MouseActionsPage;
 };
 
 export const test = base.extend<MyFixtures>({
@@ -51,7 +51,11 @@ export const test = base.extend<MyFixtures>({
     },
     calendarPage: async ({ page }, use) => {
         await use(new CalendarPage(page));
-    }
+    },
+    mouseActionsPage: async ({ page }, use) => {
+        await use(new MouseActionsPage(page));
+    },
+
 });
 
 export { expect } from '@playwright/test';
