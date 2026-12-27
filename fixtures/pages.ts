@@ -7,6 +7,8 @@ import { DropdownPage } from '../pages/DropdownPage';
 import { AlertsPage } from '../pages/AlertsPage';
 import { FramePage } from '../pages/FramePage';
 import { ShoppingPage } from '../pages/ShoppingPage';
+import { CalendarPage } from '../pages/CalendarPage';
+
 
 
 type MyFixtures = {
@@ -19,6 +21,7 @@ type MyFixtures = {
     alertsPage: AlertsPage;
     framePage: FramePage;
     shoppingPage: ShoppingPage;
+    calendarPage: CalendarPage;
 };
 
 export const test = base.extend<MyFixtures>({
@@ -45,6 +48,9 @@ export const test = base.extend<MyFixtures>({
     },
     shoppingPage: async ({ page }, use) => {
         await use(new ShoppingPage(page));
+    },
+    calendarPage: async ({ page }, use) => {
+        await use(new CalendarPage(page));
     }
 });
 
