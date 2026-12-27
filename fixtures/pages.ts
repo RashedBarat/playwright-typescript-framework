@@ -3,6 +3,11 @@ import { LoginPage } from '../pages/LoginPage';
 import { DashboardPage } from '../pages/DashboardPage';
 import { WebTablePage } from '../pages/WebTablePage';
 import { FormPage } from '../pages/FormPage';
+import { DropdownPage } from '../pages/DropdownPage';
+import { AlertsPage } from '../pages/AlertsPage';
+import { FramePage } from '../pages/FramePage';
+import { ShoppingPage } from '../pages/ShoppingPage';
+
 
 type MyFixtures = {
 
@@ -10,6 +15,10 @@ type MyFixtures = {
     dashboardPage: DashboardPage;
     webTablePage: WebTablePage;
     formPage: FormPage;
+    dropdownPage: DropdownPage;
+    alertsPage: AlertsPage;
+    framePage: FramePage;
+    shoppingPage: ShoppingPage;
 };
 
 export const test = base.extend<MyFixtures>({
@@ -24,6 +33,18 @@ export const test = base.extend<MyFixtures>({
     },
     formPage: async ({ page }, use) => {
         await use(new FormPage(page));
+    },
+    dropdownPage: async ({ page }, use) => {
+        await use(new DropdownPage(page));
+    },
+    alertsPage: async ({ page }, use) => {
+        await use(new AlertsPage(page));
+    },
+    framePage: async ({ page }, use) => {
+        await use(new FramePage(page));
+    },
+    shoppingPage: async ({ page }, use) => {
+        await use(new ShoppingPage(page));
     }
 });
 
