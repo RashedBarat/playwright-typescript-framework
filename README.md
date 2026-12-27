@@ -9,6 +9,10 @@ UI test automation for the [Scripted QA](https://www.scriptedqa.com/) practice s
 - Login with valid and invalid details, and sign out
 - Tables: checking rows, searching and cancelling an order
 - Forms: text fields, dropdown, radio buttons, checkboxes, file upload and submit
+- Custom dropdown, browser alert and iframe
+- Calendar: picking a date by month, year and day
+- Mouse actions: click, hover menu, and drag and drop
+- Shopping: adding products, checking the total and placing an order
 
 ## How it is built
 
@@ -16,6 +20,7 @@ UI test automation for the [Scripted QA](https://www.scriptedqa.com/) practice s
 - **Custom fixtures** give each test its page objects
 - **Data-driven tests** read from JSON files
 - **GitHub Actions** runs the tests on every push to main
+- **Saved login** signs in once, and the other tests reuse the session
 
 ## Folders
 
